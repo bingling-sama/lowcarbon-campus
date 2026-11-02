@@ -1,0 +1,17 @@
+# Build output
+target/
+
+# Maven shade plugin artifact
+dependency-reduced-pom.xml
+
+# Runtime data
+campus.db
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
